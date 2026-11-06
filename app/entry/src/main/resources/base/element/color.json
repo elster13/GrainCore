@@ -1,0 +1,36 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FF1F6B4A"
+    },
+    {
+      "name": "brand_green",
+      "value": "#FF1F6B4A"
+    },
+    {
+      "name": "brand_green_dark",
+      "value": "#FF12402C"
+    },
+    {
+      "name": "brand_gold",
+      "value": "#FFE8B33A"
+    },
+    {
+      "name": "brand_danger",
+      "value": "#FFC8402F"
+    },
+    {
+      "name": "page_bg",
+      "value": "#FFF6F8F6"
+    },
+    {
+      "name": "text_ink",
+      "value": "#FF1C2421"
+    },
+    {
+      "name": "text_grey",
+      "value": "#FF6E7B75"
+    }
+  ]
+}

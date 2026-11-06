@@ -1,0 +1,6 @@
+﻿.env
+graincore.db
+__pycache__/
+*.log
+*.err
+.venv/

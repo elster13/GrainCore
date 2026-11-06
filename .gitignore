@@ -1,0 +1,39 @@
+# 构建产物
+app/entry/build/
+app/build/
+app/.hvigor/
+app/.hvigor-home/
+app/oh_modules/
+app/node_modules/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# 本地环境（不要提交，含账号与密钥）
+server/.venv/
+server/.env
+.env
+
+# 本地数据与日志
+*.db
+*.db-wal
+*.db-shm
+server/*.log
+server/*.err
+
+# 生成中间物
+docs/.build/
+**/.edge-profile/
+**/.edge-shot/
+.tmp/
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# 传输用的打包文件
+*.zip
+

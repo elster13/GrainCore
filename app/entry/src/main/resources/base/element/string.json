@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "粮油酿造行业 AI 智能体原生应用"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "罐区驾驶舱与 Agent 处置入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "粮芯智酿"
+    }
+  ]
+}
