@@ -37,3 +37,6 @@ Thumbs.db
 # 传输用的打包文件
 *.zip
 
+video/*.mp4
+ppt/*.pptx
+
